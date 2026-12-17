@@ -2,7 +2,7 @@
 
 Analysis of patient admissions and billing using MySQL and Power BI.
 
-![Dashboard](dashboard (6).png)
+![Dashboard](dashboard%20%286%29.png)
 
 ## Process
 1. Imported the CSV into MySQL
