@@ -1,7 +1,12 @@
 # Healthcare Patient Analysis
 
 Analysis of patient admissions and billing using MySQL and Power BI.
-[View the live dashboard](https://datastudio.google.com/reporting/e1987d66-435e-450d-8518-eadc907a7f42)
+
+Analysis of patient admissions and billing using MySQL and Power BI.
+
+🔗 [View the live dashboard](https://datastudio.google.com/reporting/e1987d66-435e-450d-8518-eadc907a7f42)
+
+
 ![Dashboard](dashboard%20%286%29.png)
 
 ## Process
